@@ -1,0 +1,5 @@
+ID | Username      | Email                 | Role
+-------------------------------------------------------
+01 | alex_dev      | alex@example.com      | Admin
+02 | sarah_codes   | sarah@example.com     | Editor
+03 | mike_test     | mike@example.com      | Viewer
